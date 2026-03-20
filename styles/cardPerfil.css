@@ -1,0 +1,40 @@
+#card{
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+    padding: 15px;
+    position: absolute;
+    width: 400px;
+    height: 600px;
+    top: 25%;
+    left: 40%;
+    z-index: 9999;
+    color: aliceblue;
+    background-color:  rgba(30, 34, 50, 0.8);
+    border-radius: 10px;
+    border: 1px solid white;
+}
+
+#card.active{
+     opacity: 1;
+     visibility: visible;
+}
+
+p{
+    text-align: center;
+    margin: 5px 0 5px 0;
+    font-weight: bold;
+}
+
+#cardPerfil{
+    cursor: pointer;
+}
+
+.informacion{
+    height: max-content;
+}
+
+.datos{
+    margin: 50px;
+    font-weight: bold;
+}
