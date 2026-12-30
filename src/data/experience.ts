@@ -48,7 +48,7 @@ export const experience: Record<ExperienceCategory, ExperienceEntry[]> = {
       title: { es: 'Desarrollador Full Stack', en: 'Full Stack Developer' },
       place: { es: 'Freelance', en: 'Freelance' },
       period: { es: 'Jun 2026 - Sep 2026', en: 'Jun 2026 - Sep 2026' },
-      technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'Prisma'],
+      technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'Prisma', 'Docker'],
       points: {
         es: [
           'Desarrollé desde cero 2 páginas web para clientes con React, Node.js y Express, con gestión de clientes e inventario.',
