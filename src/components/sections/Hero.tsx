@@ -9,7 +9,7 @@ import { GithubIcon, LinkedinIcon } from '../ui/BrandIcons';
 import { Skyline } from '../ui/Skyline';
 
 export function Hero() {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
   return (
     <section id="home" aria-labelledby="hero-name" className="hero relative isolate flex flex-col overflow-hidden">
       <motion.div
@@ -46,7 +46,7 @@ export function Hero() {
             <ActionLink href="#contact" unavailableLabel={t.links.soon}>
               {t.hero.contact}
             </ActionLink>
-            <ActionLink href={asset(personal.cv)} download unavailableLabel={t.links.soon} className="hero-solid">
+            <ActionLink href={asset(personal.cv[language])} download unavailableLabel={t.links.soon} className="hero-solid">
               <Download size={18} aria-hidden />
               {t.hero.cv}
             </ActionLink>

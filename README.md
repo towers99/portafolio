@@ -27,7 +27,7 @@ El sitio se publica gratis con GitHub Pages desde el repositorio `towers99/porta
 | Tecnologías | `src/data/skills.ts` |
 | Todos los textos | `src/locales/es.json` y `src/locales/en.json` |
 
-Un enlace vacío (`''`) se muestra como no disponible. Para el CV, copia el PDF en `public/` y escribe su ruta en `cv`, por ejemplo `/cv.pdf`.
+Un enlace vacío (`''`) se muestra como no disponible. El CV tiene un PDF por idioma: copia ambos en `public/` y escribe sus rutas en `cv.es` y `cv.en`. El botón descarga el del idioma elegido en la página.
 
 El formulario de contacto se activa al configurar el correo: abre el mensaje en la aplicación de correo del visitante, no lo envía por su cuenta.
 

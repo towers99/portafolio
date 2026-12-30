@@ -11,6 +11,9 @@ export const personal = {
   linkedin: 'https://www.linkedin.com/in/jeisonvillamizar/',
   /** Con indicativo de país y solo dígitos. Ejemplo para Colombia: '573001234567' */
   whatsapp: '573228280616',
-  /** Copia tu CV en `public/` y escribe aquí su ruta. Ejemplo: '/cv-jeison-torres.pdf' */
-  cv: '/CV_Jeison_Torres_QA.pdf',
+  /** Un CV por idioma: el botón descarga el del idioma elegido en la página. Copia los PDF en `public/`. */
+  cv: {
+    es: '/CV_Jeison_Torres_QA.pdf',
+    en: '/CV_Jeison_Torres_QA_EN.pdf',
+  },
 };
