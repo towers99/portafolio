@@ -4,13 +4,13 @@
  */
 export const personal = {
   name: 'Jeison Torres',
-  /** Ejemplo: 'hola@midominio.com' */
-  email: 'jeisonvillamizar105@gmail.com',
+  /** Solo hace falta si `formKey` está vacía. Ejemplo: 'hola@midominio.com' */
+  email: '',
   /**
    * Clave de Web3Forms (https://web3forms.com). Es pública por diseño. Con ella el formulario envía
    * los mensajes desde la página; vacía, los abre en la aplicación de correo del visitante.
    */
-  formKey: '',
+  formKey: 'b24dffa7-de85-4581-9dc5-da18a4cef78b',
   github: 'https://github.com/towers99',
   /** Ejemplo: 'https://www.linkedin.com/in/tu-usuario' */
   linkedin: 'https://www.linkedin.com/in/jeisonvillamizar/',
