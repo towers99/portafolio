@@ -130,10 +130,6 @@
   "contact": {
     "title": "Contacto",
     "intro": "¿Tienes una vacante o un proyecto en mente? Escríbeme y conversamos.",
-    "copy": "Copiar correo",
-    "copied": "Correo copiado",
-    "copyFailed": "No se pudo copiar. Selecciona el correo y cópialo a mano.",
-    "emailSoon": "Correo disponible próximamente",
     "form": {
       "name": "Nombre",
       "email": "Tu correo",

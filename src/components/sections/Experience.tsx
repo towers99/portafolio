@@ -28,6 +28,15 @@ export function Experience() {
                   <h4 className="text-xl font-semibold">{entry.title[language]}</h4>
                   <p className="mt-1 text-muted">{entry.place[language]}</p>
                   {entry.period && <p className="text-muted">{entry.period[language]}</p>}
+                  {entry.technologies && (
+                    <ul aria-label={t.projects.technologies} className="mt-3 flex flex-wrap gap-1.5">
+                      {entry.technologies.map((technology) => (
+                        <li key={technology} className="rounded-md bg-raised px-2 py-0.5 text-sm">
+                          {technology}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                   {entry.points && (
                     <ul className="mt-3 max-w-[62ch] list-disc space-y-1.5 pl-5 marker:text-accent">
                       {entry.points[language].map((point) => (

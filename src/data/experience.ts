@@ -7,6 +7,8 @@ export interface ExperienceEntry {
   place: Record<Language, string>;
   /** Opcional: sin periodo, la página no muestra ninguna fecha. */
   period?: Record<Language, string>;
+  /** Opcional: tecnologías y herramientas que se usaron. */
+  technologies?: string[];
   /** Opcional: qué hiciste, un punto por línea. */
   points?: Record<Language, string[]>;
 }
@@ -20,6 +22,7 @@ export const experience: Record<ExperienceCategory, ExperienceEntry[]> = {
     {
       title: { es: 'QA Tester Junior', en: 'Junior QA Tester' },
       place: { es: 'SDSTI', en: 'SDSTI' },
+      technologies: ['Postman', 'Vitest'],
       points: {
         es: [
           'Pruebas manuales y exploratorias en sitios web para comprobar su funcionamiento.',
@@ -45,6 +48,7 @@ export const experience: Record<ExperienceCategory, ExperienceEntry[]> = {
       title: { es: 'Desarrollador Full Stack', en: 'Full Stack Developer' },
       place: { es: 'Freelance', en: 'Freelance' },
       period: { es: 'Jun 2026 - Sep 2026', en: 'Jun 2026 - Sep 2026' },
+      technologies: ['React', 'Node.js', 'Express'],
       points: {
         es: [
           'Desarrollé desde cero 2 páginas web para clientes con React, Node.js y Express, con gestión de clientes e inventario.',
@@ -63,6 +67,7 @@ export const experience: Record<ExperienceCategory, ExperienceEntry[]> = {
       title: { es: 'Desarrollador Full Stack', en: 'Full Stack Developer' },
       place: { es: 'Proyecto SENA MakeuShop', en: 'SENA Project MakeuShop' },
       period: { es: 'Ene 2026 - Sep 2026', en: 'Jan 2026 - Sep 2026' },
+      technologies: ['Java', 'Spring Boot', 'Git', 'GitHub', 'Claude Code'],
       points: {
         es: [
           'Desarrollé y mantuve una aplicación web full stack con operaciones CRUD para la gestión de inventario en Java y Spring Boot.',

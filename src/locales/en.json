@@ -130,10 +130,6 @@
   "contact": {
     "title": "Contact",
     "intro": "Do you have an opening or a project in mind? Write to me and let's talk.",
-    "copy": "Copy email",
-    "copied": "Email copied",
-    "copyFailed": "Could not copy. Select the email and copy it by hand.",
-    "emailSoon": "Email coming soon",
     "form": {
       "name": "Name",
       "email": "Your email",
