@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Jeison Torres, software developer",
+    "description": "Portfolio of Jeison Torres, software developer: frontend, backend, full stack and QA with React, TypeScript, Node.js, Java and Spring Boot."
+  },
+  "nav": {
+    "label": "Main navigation",
+    "skip": "Skip to content",
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "toDark": "Switch to dark theme",
+    "toLight": "Switch to light theme"
+  },
+  "settings": {
+    "open": "Raven and animation options",
+    "title": "Raven and animations",
+    "mascot": "Show the raven",
+    "reduce": "Reduce animations"
+  },
+  "hero": {
+    "role": "Software Developer",
+    "tagline": "Building digital experiences and technology solutions.",
+    "projects": "View projects",
+    "contact": "Contact me",
+    "cv": "Download CV"
+  },
+  "links": {
+    "soon": "Coming soon",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp",
+    "email": "Email"
+  },
+  "about": {
+    "title": "About me",
+    "lead": "I am a software developer who works across the whole path of a product: the interface people see, the API behind it, and the tests that confirm it works.",
+    "body": "I move between React and TypeScript on the frontend, and Node.js or Java with Spring Boot on the backend. I am looking for a team where I can contribute from day one and keep growing as a developer.",
+    "points": [
+      { "title": "Software development", "text": "Complete web applications, from the database to the screen." },
+      { "title": "Building solutions", "text": "I understand the problem first. Then I choose the technology." },
+      { "title": "AI solutions", "text": "I bring artificial intelligence in where it solves a real problem." },
+      { "title": "Software quality", "text": "QA and testing are part of development, not a final step." },
+      { "title": "Continuous learning", "text": "Every project is a reason to learn something new and apply it." },
+      { "title": "Teamwork", "text": "Clear code, changes that are easy to review, and direct communication." }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "intro": "The technologies I build with, grouped by their place in a project.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "databases": "Databases",
+      "devops": "DevOps",
+      "ai": "AI",
+      "testing": "Testing",
+      "tools": "Tools"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "These six projects are demos: they show the kind of product I want to build and are not finished work yet.",
+    "introReal": "A selection of what I have built.",
+    "demo": "Demo project",
+    "details": "View details",
+    "close": "Close details",
+    "technologies": "Technologies",
+    "features": "What it would include",
+    "featuresReal": "What it includes",
+    "repo": "Repository",
+    "live": "Live demo",
+    "demoNote": "Demo project. The repository and live demo will be linked once they exist.",
+    "status": { "concept": "Concept", "inProgress": "In progress", "finished": "Finished" },
+    "items": {
+      "monitoring": {
+        "name": "Web monitoring",
+        "description": "A SaaS platform that watches websites and warns you when one stops responding.",
+        "alt": "Pixel art illustration of a watchtower casting signals over an activity chart",
+        "features": ["Regular availability checks", "Response time history", "Alerts when a site goes down"]
+      },
+      "invoicing": {
+        "name": "Electronic invoicing",
+        "description": "A system to issue invoices, follow their status and check each client's history.",
+        "alt": "Pixel art illustration of a scroll with invoice lines and a violet wax seal",
+        "features": ["Invoices with taxes", "Payment status by client", "PDF download"]
+      },
+      "clothing": {
+        "name": "Clothing store",
+        "description": "An online store with a catalog by size and color, a cart and order tracking.",
+        "alt": "Pixel art illustration of a cloak, a shirt and a hat on display in a shop",
+        "features": ["Filters by size, color and price", "Persistent cart", "Catalog admin panel"]
+      },
+      "inventory": {
+        "name": "Inventory control",
+        "description": "An inventory system with stock in, stock out and warnings when a product runs low.",
+        "alt": "Pixel art illustration of shelves with chests, potions and boxes",
+        "features": ["Stock in and stock out", "Low stock alerts", "Reports by product"]
+      },
+      "menu": {
+        "name": "Digital menu",
+        "description": "A restaurant menu that opens from a QR code and updates in seconds.",
+        "alt": "Pixel art illustration of a steaming dish next to a phone showing a QR code",
+        "features": ["Menu available from a QR code", "Editable dishes and prices", "Categories and allergens"]
+      },
+      "remote": {
+        "name": "Remote access",
+        "description": "An app to view and control another computer from the browser with its owner's permission.",
+        "alt": "Pixel art illustration of two computers connected by a violet portal",
+        "features": ["Sessions with explicit authorization", "Real-time screen sharing", "Connection log"]
+      }
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "intro": "My professional and academic path.",
+    "empty": "This information will be published soon.",
+    "categories": {
+      "work": "Professional experience",
+      "internships": "Internships",
+      "education": "Education",
+      "collaboration": "Project participation"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Do you have an opening or a project in mind? Write to me and let's talk.",
+    "copy": "Copy email",
+    "copied": "Email copied",
+    "copyFailed": "Could not copy. Select the email and copy it by hand.",
+    "emailSoon": "Email coming soon",
+    "form": {
+      "name": "Name",
+      "email": "Your email",
+      "message": "Message",
+      "submit": "Open in my email",
+      "hint": "The message opens in your email app so you can send it from there.",
+      "unavailable": "The form will be enabled once the contact email is published.",
+      "opened": "Your email app was asked to open the message. Send it from there.",
+      "subject": "Contact from the portfolio",
+      "nameError": "Enter your name.",
+      "emailError": "Enter a valid email, for example name@company.com.",
+      "messageError": "Enter a message."
+    }
+  },
+  "footer": { "rights": "All rights reserved.", "top": "Back to top" },
+  "raven": {
+    "poke": "Say hello to the raven",
+    "messages": {
+      "welcome": "Welcome to my world!",
+      "about": "Jeison writes the code. I supervise.",
+      "skills": "This is what the nest is made of.",
+      "projects": "Ideas are hatching here.",
+      "experience": "Let me read along...",
+      "contact": "Thanks for stopping by!",
+      "openProject": "This project looks interesting.",
+      "themeDark": "Finally. I see better at night.",
+      "themeLight": "So bright! I'll get used to it.",
+      "language": "I speak English too!",
+      "wake": "I wasn't asleep, I was compiling."
+    },
+    "pokes": [
+      "Looking for a developer?",
+      "Compiling ideas...",
+      "Not bugs, features.",
+      "Works in my nest.",
+      "Coffee? Always.",
+      "Mind the feathers!"
+    ]
+  }
+}

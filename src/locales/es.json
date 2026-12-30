@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Jeison Torres, desarrollador de software",
+    "description": "Portafolio de Jeison Torres, desarrollador de software: frontend, backend, full stack y QA con React, TypeScript, Node.js, Java y Spring Boot."
+  },
+  "nav": {
+    "label": "Navegación principal",
+    "skip": "Saltar al contenido",
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "skills": "Habilidades",
+    "projects": "Proyectos",
+    "experience": "Experiencia",
+    "contact": "Contacto",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma",
+    "toDark": "Cambiar a tema oscuro",
+    "toLight": "Cambiar a tema claro"
+  },
+  "settings": {
+    "open": "Opciones del cuervo y animaciones",
+    "title": "Cuervo y animaciones",
+    "mascot": "Mostrar el cuervo",
+    "reduce": "Reducir animaciones"
+  },
+  "hero": {
+    "role": "Desarrollador de Software",
+    "tagline": "Construyendo experiencias digitales y soluciones tecnológicas.",
+    "projects": "Ver proyectos",
+    "contact": "Contactarme",
+    "cv": "Descargar CV"
+  },
+  "links": {
+    "soon": "Disponible próximamente",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "whatsapp": "WhatsApp",
+    "email": "Correo"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "lead": "Soy desarrollador de software y trabajo en todo el recorrido de un producto: la interfaz que ve la persona, la API que la sostiene y las pruebas que confirman que funciona.",
+    "body": "Me muevo entre React y TypeScript en el frontend, y Node.js o Java con Spring Boot en el backend. Busco un equipo donde pueda aportar desde el primer día y seguir creciendo como desarrollador.",
+    "points": [
+      { "title": "Desarrollo de software", "text": "Aplicaciones web completas, de la base de datos a la pantalla." },
+      { "title": "Construcción de soluciones", "text": "Primero entiendo el problema. Después elijo la tecnología." },
+      { "title": "Soluciones con IA", "text": "Integro inteligencia artificial donde resuelve un problema real." },
+      { "title": "Calidad del software", "text": "QA y testing forman parte del desarrollo, no son un paso final." },
+      { "title": "Aprendizaje continuo", "text": "Cada proyecto es una razón para aprender algo nuevo y aplicarlo." },
+      { "title": "Trabajo en equipo", "text": "Código claro, cambios fáciles de revisar y comunicación directa." }
+    ]
+  },
+  "skills": {
+    "title": "Habilidades",
+    "intro": "Las tecnologías con las que construyo, agrupadas por su lugar en un proyecto.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "databases": "Bases de datos",
+      "devops": "DevOps",
+      "ai": "IA",
+      "testing": "Testing",
+      "tools": "Herramientas"
+    }
+  },
+  "projects": {
+    "title": "Proyectos",
+    "intro": "Estos seis proyectos son demostraciones: muestran el tipo de producto que quiero construir y todavía no son trabajos terminados.",
+    "introReal": "Una selección de lo que he construido.",
+    "demo": "Demostración",
+    "details": "Ver detalles",
+    "close": "Cerrar detalles",
+    "technologies": "Tecnologías",
+    "features": "Qué incluiría",
+    "featuresReal": "Qué incluye",
+    "repo": "Repositorio",
+    "live": "Demo",
+    "demoNote": "Proyecto de demostración. El repositorio y la demo se enlazarán cuando existan.",
+    "status": { "concept": "Concepto", "inProgress": "En desarrollo", "finished": "Finalizado" },
+    "items": {
+      "monitoring": {
+        "name": "Monitoreo web",
+        "description": "Plataforma SaaS que vigila sitios web y avisa cuando alguno deja de responder.",
+        "alt": "Ilustración pixel art de una torre de vigilancia que proyecta señales sobre una gráfica de actividad",
+        "features": ["Comprobaciones periódicas de disponibilidad", "Historial de tiempos de respuesta", "Alertas cuando un sitio se cae"]
+      },
+      "invoicing": {
+        "name": "Facturación electrónica",
+        "description": "Sistema para emitir facturas, seguir su estado y consultar el historial de cada cliente.",
+        "alt": "Ilustración pixel art de un pergamino con líneas de factura y un sello de cera violeta",
+        "features": ["Creación de facturas con impuestos", "Estados de pago por cliente", "Descarga en PDF"]
+      },
+      "clothing": {
+        "name": "Tienda de ropa",
+        "description": "E-commerce con catálogo por tallas y colores, carrito y seguimiento del pedido.",
+        "alt": "Ilustración pixel art de una capa, una camisa y un sombrero expuestos en una tienda",
+        "features": ["Filtros por talla, color y precio", "Carrito persistente", "Panel para administrar el catálogo"]
+      },
+      "inventory": {
+        "name": "Control de inventario",
+        "description": "Sistema de inventario con entradas, salidas y avisos cuando un producto se agota.",
+        "alt": "Ilustración pixel art de estanterías con cofres, pociones y cajas",
+        "features": ["Movimientos de entrada y salida", "Alertas de existencias bajas", "Reportes por producto"]
+      },
+      "menu": {
+        "name": "Menú digital",
+        "description": "Carta para restaurantes que se abre con un código QR y se actualiza en segundos.",
+        "alt": "Ilustración pixel art de un plato humeante junto a un teléfono con un código QR",
+        "features": ["Carta accesible desde un código QR", "Platos y precios editables", "Categorías y alérgenos"]
+      },
+      "remote": {
+        "name": "Acceso remoto",
+        "description": "Aplicación para ver y controlar otro equipo desde el navegador con permiso de su dueño.",
+        "alt": "Ilustración pixel art de dos ordenadores conectados por un portal violeta",
+        "features": ["Sesiones con autorización explícita", "Pantalla compartida en tiempo real", "Registro de conexiones"]
+      }
+    }
+  },
+  "experience": {
+    "title": "Experiencia",
+    "intro": "Mi recorrido profesional y académico.",
+    "empty": "Esta información se publicará próximamente.",
+    "categories": {
+      "work": "Experiencia profesional",
+      "internships": "Prácticas",
+      "education": "Formación",
+      "collaboration": "Participación en proyectos"
+    }
+  },
+  "contact": {
+    "title": "Contacto",
+    "intro": "¿Tienes una vacante o un proyecto en mente? Escríbeme y conversamos.",
+    "copy": "Copiar correo",
+    "copied": "Correo copiado",
+    "copyFailed": "No se pudo copiar. Selecciona el correo y cópialo a mano.",
+    "emailSoon": "Correo disponible próximamente",
+    "form": {
+      "name": "Nombre",
+      "email": "Tu correo",
+      "message": "Mensaje",
+      "submit": "Abrir en mi correo",
+      "hint": "El mensaje se abre en tu aplicación de correo para que lo envíes desde ahí.",
+      "unavailable": "El formulario se activará cuando el correo de contacto esté publicado.",
+      "opened": "Se pidió a tu aplicación de correo que abra el mensaje. Envíalo desde ahí.",
+      "subject": "Contacto desde el portafolio",
+      "nameError": "Escribe tu nombre.",
+      "emailError": "Escribe un correo válido, por ejemplo nombre@empresa.com.",
+      "messageError": "Escribe un mensaje."
+    }
+  },
+  "footer": { "rights": "Todos los derechos reservados.", "top": "Volver al inicio" },
+  "raven": {
+    "poke": "Saludar al cuervo",
+    "messages": {
+      "welcome": "¡Bienvenido a mi mundo!",
+      "about": "Jeison escribe el código. Yo superviso.",
+      "skills": "Con esto construimos el nido.",
+      "projects": "Aquí se están incubando ideas.",
+      "experience": "Déjame leer contigo...",
+      "contact": "¡Gracias por la visita!",
+      "openProject": "Este proyecto está interesante.",
+      "themeDark": "Por fin, de noche veo mejor.",
+      "themeLight": "¡Cuánta luz! Ya me acostumbro.",
+      "language": "¡También hablo español!",
+      "wake": "No dormía, estaba compilando."
+    },
+    "pokes": [
+      "¿Buscas un desarrollador?",
+      "Estoy compilando ideas...",
+      "No son bugs, son características.",
+      "En mi nido, funciona.",
+      "¿Café? Siempre.",
+      "¡Cuidado con las plumas!"
+    ]
+  }
+}
