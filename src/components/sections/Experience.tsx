@@ -6,8 +6,8 @@ import { SectionHeading } from '../ui/SectionHeading';
 const CATEGORIES: [ExperienceCategory, LucideIcon][] = [
   ['work', Briefcase],
   ['internships', Handshake],
-  ['education', GraduationCap],
   ['collaboration', Users],
+  ['education', GraduationCap],
 ];
 
 export function Experience() {
@@ -16,27 +16,28 @@ export function Experience() {
     <section id="experience" aria-labelledby="experience-title" className="shell section">
       <SectionHeading section="experience" title={t.experience.title} intro={t.experience.intro} />
       <div className="divide-y divide-line border-y border-line">
-        {CATEGORIES.map(([id, Icon]) => (
+        {CATEGORIES.filter(([id]) => experience[id].length > 0).map(([id, Icon]) => (
           <div key={id} className="grid gap-x-12 gap-y-3 py-8 md:grid-cols-[17rem_1fr]">
             <h3 className="flex items-start gap-3 text-lg font-semibold">
               <Icon size={22} className="mt-0.5 shrink-0 text-accent" aria-hidden />
               {t.experience.categories[id]}
             </h3>
-            {experience[id].length === 0 ? (
-              <p className="text-muted">{t.experience.empty}</p>
-            ) : (
-              <ul className="space-y-8">
-                {experience[id].map((entry) => (
-                  <li key={`${entry.place}-${entry.period.es}`}>
-                    <h4 className="text-xl font-semibold">{entry.title[language]}</h4>
-                    <p className="mt-1 text-muted">
-                      {entry.place}, {entry.period[language]}
-                    </p>
-                    <p className="mt-2 max-w-[62ch]">{entry.summary[language]}</p>
-                  </li>
-                ))}
-              </ul>
-            )}
+            <ul className="space-y-8">
+              {experience[id].map((entry) => (
+                <li key={`${entry.title.es}-${entry.place.es}`}>
+                  <h4 className="text-xl font-semibold">{entry.title[language]}</h4>
+                  <p className="mt-1 text-muted">{entry.place[language]}</p>
+                  {entry.period && <p className="text-muted">{entry.period[language]}</p>}
+                  {entry.points && (
+                    <ul className="mt-3 max-w-[62ch] list-disc space-y-1.5 pl-5 marker:text-accent">
+                      {entry.points[language].map((point) => (
+                        <li key={point}>{point}</li>
+                      ))}
+                    </ul>
+                  )}
+                </li>
+              ))}
+            </ul>
           </div>
         ))}
       </div>
