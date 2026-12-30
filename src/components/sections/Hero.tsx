@@ -55,7 +55,7 @@ export function Hero() {
           <ul className="mt-5 flex gap-1">
             <SocialLink href={personal.github} label={t.links.github} icon={<GithubIcon />} />
             <SocialLink href={personal.linkedin} label={t.links.linkedin} icon={<LinkedinIcon />} />
-            <SocialLink href={personal.email && `mailto:${personal.email}`} label={t.links.email} icon={<Mail size={21} aria-hidden />} />
+            <SocialLink href={personal.formKey ? '#contact' : personal.email && `mailto:${personal.email}`} label={t.links.email} icon={<Mail size={21} aria-hidden />} />
           </ul>
         </motion.div>
       </div>

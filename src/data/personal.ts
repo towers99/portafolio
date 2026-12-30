@@ -6,6 +6,11 @@ export const personal = {
   name: 'Jeison Torres',
   /** Ejemplo: 'hola@midominio.com' */
   email: 'jeisonvillamizar105@gmail.com',
+  /**
+   * Clave de Web3Forms (https://web3forms.com). Es pública por diseño. Con ella el formulario envía
+   * los mensajes desde la página; vacía, los abre en la aplicación de correo del visitante.
+   */
+  formKey: '',
   github: 'https://github.com/towers99',
   /** Ejemplo: 'https://www.linkedin.com/in/tu-usuario' */
   linkedin: 'https://www.linkedin.com/in/jeisonvillamizar/',

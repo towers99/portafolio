@@ -1,28 +1,32 @@
-import { useState, type FormEvent } from 'react';
+import { useRef, useState, type FormEvent } from 'react';
 import { personal } from '../../data/personal';
 import { useLanguage } from '../../hooks/useLanguage';
+import { sendMessage } from '../../lib/sendMessage';
 import { Button } from '../ui/Button';
 
 type Field = 'name' | 'email' | 'message';
+type Status = 'idle' | 'opened' | 'sending' | 'sent' | 'failed';
 const EMPTY: Record<Field, string> = { name: '', email: '', message: '' };
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /**
- * No hay backend: el formulario prepara el mensaje y lo abre en la aplicación
- * de correo del visitante. Nunca afirma que el mensaje se envió.
+ * Con `personal.formKey`, envía el mensaje desde la página y solo dice que se envió cuando el
+ * servicio lo confirma. Sin clave, lo abre en la aplicación de correo del visitante.
  */
 export function ContactForm() {
   const { t } = useLanguage();
   const copy = t.contact.form;
   const [values, setValues] = useState(EMPTY);
   const [invalid, setInvalid] = useState<Field[]>([]);
-  const [opened, setOpened] = useState(false);
-  const available = personal.email !== '';
+  const [status, setStatus] = useState<Status>('idle');
+  const trap = useRef<HTMLInputElement>(null);
+  const direct = personal.formKey !== '';
+  const available = direct || personal.email !== '';
   const errors: Record<Field, string> = { name: copy.nameError, email: copy.emailError, message: copy.messageError };
 
-  const submit = (event: FormEvent<HTMLFormElement>) => {
+  const submit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    if (!available) return;
+    if (!available || status === 'sending') return;
     const wrong: Field[] = [];
     if (!values.name.trim()) wrong.push('name');
     if (!EMAIL.test(values.email.trim())) wrong.push('email');
@@ -32,11 +36,33 @@ export function ContactForm() {
       document.getElementById(`contact-${wrong[0]}`)?.focus();
       return;
     }
-    const subject = encodeURIComponent(`${copy.subject}: ${values.name.trim()}`);
-    const body = encodeURIComponent(`${values.message.trim()}\n\n${values.name.trim()}\n${values.email.trim()}`);
-    window.location.href = `mailto:${personal.email}?subject=${subject}&body=${body}`;
-    setOpened(true);
+    const name = values.name.trim();
+    const email = values.email.trim();
+    const message = values.message.trim();
+    const subject = `${copy.subject}: ${name}`;
+    if (direct) {
+      // Casilla invisible para personas: si está marcada, es un robot y no se envía nada.
+      if (trap.current?.checked) return;
+      setStatus('sending');
+      const sent = await sendMessage(personal.formKey, { name, email, message, subject });
+      setStatus(sent ? 'sent' : 'failed');
+      if (sent) setValues(EMPTY);
+      return;
+    }
+    const body = `${message}\n\n${name}\n${email}`;
+    window.location.href = `mailto:${personal.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    setStatus('opened');
   };
+
+  const idleHint = direct ? copy.sendHint : copy.hint;
+  const hints: Record<Status, string> = {
+    idle: idleHint,
+    sending: idleHint,
+    opened: copy.opened,
+    sent: copy.sent,
+    failed: copy.failed,
+  };
+  const hint = available ? hints[status] : copy.unavailable;
 
   const field = (name: Field, autoComplete?: string) => {
     const hasError = invalid.includes(name);
@@ -45,13 +71,14 @@ export function ContactForm() {
       name,
       value: values[name],
       autoComplete,
+      readOnly: status === 'sending',
       'aria-invalid': hasError,
       'aria-describedby': hasError ? `contact-${name}-error` : undefined,
       className: `mt-2 block w-full rounded-lg border bg-page px-4 py-3 text-ink ${hasError ? 'border-danger' : 'border-line-strong hover:border-accent'}`,
       onChange: (event: { target: { value: string } }) => {
         setValues((current) => ({ ...current, [name]: event.target.value }));
         setInvalid((current) => current.filter((item) => item !== name));
-        setOpened(false);
+        setStatus('idle');
       },
     };
     return (
@@ -76,12 +103,13 @@ export function ContactForm() {
         {field('email', 'email')}
         <div className="sm:col-span-2">{field('message')}</div>
       </div>
+      {direct && <input ref={trap} type="checkbox" name="botcheck" tabIndex={-1} aria-hidden className="hidden" />}
       <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
-        <Button type="submit" variant="primary" disabled={!available} describedBy="contact-hint">
-          {copy.submit}
+        <Button type="submit" variant="primary" disabled={!available || status === 'sending'} describedBy="contact-hint">
+          {!direct ? copy.submit : status === 'sending' ? copy.sending : copy.send}
         </Button>
-        <p id="contact-hint" role="status" className="max-w-[44ch] text-sm text-muted">
-          {!available ? copy.unavailable : opened ? copy.opened : copy.hint}
+        <p id="contact-hint" role="status" className={`max-w-[44ch] text-sm ${status === 'failed' ? 'text-danger' : status === 'sent' ? 'font-semibold text-ink' : 'text-muted'}`}>
+          {hint}
         </p>
       </div>
     </form>

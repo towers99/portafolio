@@ -29,7 +29,7 @@ El sitio se publica gratis con GitHub Pages desde el repositorio `towers99/porta
 
 Un enlace vacío (`''`) se muestra como no disponible. El CV tiene un PDF por idioma: copia ambos en `public/` y escribe sus rutas en `cv.es` y `cv.en`. El botón descarga el del idioma elegido en la página.
 
-El formulario de contacto se activa al configurar el correo: abre el mensaje en la aplicación de correo del visitante, no lo envía por su cuenta.
+El formulario de contacto envía los mensajes desde la página con [Web3Forms](https://web3forms.com): crea una clave gratis con tu correo y escríbela en `formKey`. Sin clave, abre el mensaje en la aplicación de correo del visitante con la dirección de `email`.
 
 ### Reemplazar un proyecto de demostración
 
