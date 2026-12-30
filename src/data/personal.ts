@@ -12,5 +12,5 @@ export const personal = {
   /** Con indicativo de país y solo dígitos. Ejemplo para Colombia: '573001234567' */
   whatsapp: '573228280616',
   /** Copia tu CV en `public/` y escribe aquí su ruta. Ejemplo: '/cv-jeison-torres.pdf' */
-  cv: '',
+  cv: '/CV_Jeison_Torres_QA.pdf',
 };
