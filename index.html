@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jeison Torres, desarrollador de software</title>
+    <meta
+      name="description"
+      content="Portafolio de Jeison Torres, desarrollador de software: frontend, backend, full stack y QA con React, TypeScript, Node.js, Java y Spring Boot."
+    />
+    <meta name="author" content="Jeison Torres" />
+    <meta name="theme-color" content="#0a0e1e" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Jeison Torres, desarrollador de software" />
+    <meta property="og:description" content="Construyendo experiencias digitales y soluciones tecnológicas." />
+    <link rel="icon" type="image/svg+xml" href="./raven.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jeison Torres",
+        "jobTitle": "Desarrollador de Software",
+        "knowsAbout": ["React", "TypeScript", "Node.js", "Java", "Spring Boot", "PostgreSQL", "QA"]
+      }
+    </script>
+    <script>
+      // Aplica el tema antes de pintar para evitar un destello del color equivocado.
+      (function () {
+        var theme = null;
+        try {
+          theme = localStorage.getItem('portfolio-theme');
+        } catch (error) {}
+        if (theme !== 'dark' && theme !== 'light') {
+          theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-B1Oa6Arq.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-Dl_DZoUm.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-LePT2PY_.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
