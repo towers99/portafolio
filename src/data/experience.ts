@@ -48,7 +48,7 @@ export const experience: Record<ExperienceCategory, ExperienceEntry[]> = {
       title: { es: 'Desarrollador Full Stack', en: 'Full Stack Developer' },
       place: { es: 'Freelance', en: 'Freelance' },
       period: { es: 'Jun 2026 - Sep 2026', en: 'Jun 2026 - Sep 2026' },
-      technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB'],
+      technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'Prisma'],
       points: {
         es: [
           'Desarrollé desde cero 2 páginas web para clientes con React, Node.js y Express, con gestión de clientes e inventario.',
@@ -67,7 +67,7 @@ export const experience: Record<ExperienceCategory, ExperienceEntry[]> = {
       title: { es: 'Desarrollador Full Stack', en: 'Full Stack Developer' },
       place: { es: 'Proyecto SENA MakeuShop', en: 'SENA Project MakeuShop' },
       period: { es: 'Ene 2026 - Sep 2026', en: 'Jan 2026 - Sep 2026' },
-      technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'Prisma', 'Git', 'GitHub', 'Claude Code'],
+      technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'Git', 'GitHub', 'Claude Code'],
       points: {
         es: [
           'Desarrollé y mantuve una aplicación web full stack con operaciones CRUD para la gestión de inventario en Java y Spring Boot.',
